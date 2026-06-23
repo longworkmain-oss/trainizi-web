@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/Users/longdo/Desktop/PetProjects/trainizi-web/frontend/src/context/**)"
+    ]
+  }
+}
